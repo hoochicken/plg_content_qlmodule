@@ -1,5 +1,27 @@
 {
-  "require-dev": {
-    "rector/rector": "2.4.2"
-  }
+    "name": "hoochicken/plg_content_qlmodule",
+    "description": "Joomla content plugin loading any site module into an article",
+    "type": "joomla-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.3"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.64",
+        "phpunit/phpunit": "^11.5",
+        "rector/rector": "^2.4"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Hoochicken\\Plugin\\Content\\Qlmodule\\": "src/",
+            "Hoochicken\\Plugin\\Content\\Qlmodule\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "cs": "php-cs-fixer fix --dry-run --diff"
+    },
+    "config": {
+        "sort-packages": true
+    }
 }

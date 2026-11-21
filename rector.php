@@ -17,6 +17,7 @@ return RectorConfig::configure()
         rectorPreset: true
     )
     ->withPaths([
-        __DIR__ . '/qlmodule.php',
+        __DIR__ . '/src',
+        __DIR__ . '/services',
     ])// ->withPreparedSets(deadCode: true)
-    ;
+;

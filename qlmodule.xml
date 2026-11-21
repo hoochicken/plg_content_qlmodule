@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
-<extension type="plugin" version="3.7" group="content" method="upgrade">
+<extension type="plugin" group="content" method="upgrade">
     <name>PLG_CONTENT_QLMODULE_QLMODULE</name>
     <author>Mareike Riegel</author>
     <creationDate>2026</creationDate>
     <copyright>Copyright (C) 2026 ql.de All rights reserved.</copyright>
     <authorEmail>mareike.riegel@ql.de</authorEmail>
-    <authorUrl>http://ql.de/</authorUrl>
-    <version>1.7.2</version>
-	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <authorUrl>https://ql.de/</authorUrl>
+    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <version>2.0.0</version>
     <description>PLG_CONTENT_QLMODULE_DESCRIPTION</description>
+    <namespace path="src">Hoochicken\Plugin\Content\Qlmodule</namespace>
+    <files>
+        <folder plugin="qlmodule">services</folder>
+        <folder>src</folder>
+        <folder>language</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_content_qlmodule.ini</language>
+        <language tag="en-GB">language/en-GB/plg_content_qlmodule.sys.ini</language>
+        <language tag="de-DE">language/de-DE/plg_content_qlmodule.ini</language>
+        <language tag="de-DE">language/de-DE/plg_content_qlmodule.sys.ini</language>
+    </languages>
     <updateservers>
         <server type="extension" priority="1" name="qlmodule - Updates">https://raw.githubusercontent.com/hoochicken/plg_content_qlmodule/main/_jupdate/plg_content_qlmodule.xml</server>
     </updateservers>
-    <files>
-        <filename plugin="qlmodule">qlmodule.php</filename>
-        <filename plugin="qlmodule">index.html</filename>
-        <folder plugin="qlmodule">language</folder>
-        <folder plugin="qlmodule">_jupdate</folder>
-    </files>
-    <languages>
-        <language tag="en-GB">language/en-GB/en-GB.plg_content_qlmodule.ini</language>
-        <language tag="en-GB">language/en-GB/en-GB.plg_content_qlmodule.sys.ini</language>
-        <language tag="de-DE">language/de-DE/de-DE.plg_content_qlmodule.ini</language>
-        <language tag="de-DE">language/de-DE/de-DE.plg_content_qlmodule.sys.ini</language>
-    </languages>
-	<config>
-		<fields name="params">
-		</fields>
-	</config>
+    <config>
+        <fields name="params">
+        </fields>
+    </config>
 </extension>
